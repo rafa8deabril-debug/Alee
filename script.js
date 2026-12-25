@@ -3,7 +3,7 @@
 // EDITA AQUÍ las dedicatorias y el contenido de cada regalo.
 const gifts = {
   letter: {
-    kicker: "Regalo 1 · De Rafael para Alejandra",
+    kicker: "Regalo 1 · De Rafael para Alejandra.",
     icon: "✉",
     title: "Mi carta para ti",
     body: [
